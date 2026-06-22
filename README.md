@@ -96,7 +96,7 @@ Drag a rectangle around just the code (snug, with a little margin — it
 doesn't need to be pixel-perfect). Press `s` to save, `r` to redraw, `q`
 to quit. You only need to redo this if the camera or jig moves.
 
-### 2. Capture digit templates (optional but recommended)
+### 2. Capture digit templates (optional but HIGHLY RECOMMENDED for accuracy)
 
 Improves number accuracy by matching against reference images of each
 number, captured from your own webcam:
@@ -108,6 +108,8 @@ python scan_cards.py --capture-digits
 It walks through numbers 1-20. For each, show any card whose code ends in
 that number (the country doesn't matter — the number font is identical on
 all cards), let it settle, and confirm the preview that appears top-right.
+
+YOU WILL LIKELY NEED TO SKIP #13 DUE TO THE DIFFERENT CONTRAST
 
 - `SPACE` / `ENTER` — accept and advance
 - `r` — retry
