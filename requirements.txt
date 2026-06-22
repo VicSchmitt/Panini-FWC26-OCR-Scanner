@@ -1,0 +1,4 @@
+opencv-python>=4.5
+tesserocr>=2.5
+Pillow>=8.0
+numpy>=1.20
